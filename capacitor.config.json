@@ -1,0 +1,6 @@
+{
+  "appId": "com.lyudmil.jarvis.public",
+  "appName": "ЛюбоAI",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
